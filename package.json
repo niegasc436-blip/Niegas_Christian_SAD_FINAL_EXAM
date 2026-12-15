@@ -1,0 +1,12 @@
+{
+  "name": "vape-info-site",
+  "version": "1.0.0",
+  "description": "Educational website about vaping and health impacts",
+  "scripts": {
+    "lint": "htmlhint index.html",
+    "build": "mkdir -p dist && cp index.html style.css dist/"
+  },
+  "devDependencies": {
+    "htmlhint": "^1.1.4"
+  }
+}
